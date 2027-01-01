@@ -1,4 +1,4 @@
-# LUNA v2
+# LUNA 
 
 **LUNA** is a camera-based, context-aware monitoring prototype built with Python, OpenCV, and Ultralytics YOLO. It analyzes a live camera feed locally and displays people, selected objects, possible weapon-related detections, room-baseline changes, and possible fall-related events.
 
@@ -345,4 +345,10 @@ Repeated alerts with the same key may be suppressed during the cooldown period. 
 
 ## License
 
-No license information was provided with the supplied project files. Add a `LICENSE` file before distributing or publishing the project, and make sure the licenses for the YOLO model weights and other dependencies are compatible with your intended use.
+The source code of **Luna** is intended to be licensed under the MIT License.
+
+You are free to use, modify, and distribute the code, subject to the terms of the MIT License.
+
+**Third-party components:** Luna uses YOLO and other third-party dependencies. Their respective licences and usage restrictions apply separately. Please verify that the model weights and dependencies are compatible with your intended use.
+
+See the [`LICENSE`](LICENSE) file for the full licence terms.
